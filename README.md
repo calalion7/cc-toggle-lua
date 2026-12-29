@@ -1,0 +1,1 @@
+Reads a column width from a clipboard pipe, toggles the target colorcolumn state, and outputs compact JSON with zero external dependencies.
